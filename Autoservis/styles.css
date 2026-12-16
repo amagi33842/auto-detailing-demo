@@ -15,7 +15,7 @@
 }
 
 * { box-sizing: border-box; margin: 0; padding: 0; }
-html { scroll-behavior: smooth; scroll-padding-top: 80px; }
+html { scroll-behavior: smooth; scroll-padding-top: 80px; overflow-anchor: none; }
 body {
   background: var(--bg);
   color: var(--text);
@@ -24,6 +24,7 @@ body {
   line-height: 1.55;
   -webkit-font-smoothing: antialiased;
   overflow-x: hidden;
+  overflow-x: clip;
 }
 img { display: block; max-width: 100%; }
 a { color: inherit; text-decoration: none; }
@@ -569,8 +570,10 @@ em { font-style: normal; color: var(--accent); }
   .tacho__gauge { order: -1; width: min(72vw, 46vh); }
   .tacho__copy .h2 { display: none; }
   .tacho__copy .tag { display: none; }
-  .tacho__stages li { opacity: 0; display: none; }
-  .tacho__stages li.is-current { display: flex; opacity: 1; transform: none; }
+  .tacho__stages { grid-template-areas: "stage"; }
+  .tacho__stages li { grid-area: stage; opacity: 0; transform: none; pointer-events: none; }
+  .tacho__stages li.is-on { opacity: 0; }
+  .tacho__stages li.is-current { opacity: 1; transform: none; }
 
   .calc__body { grid-template-columns: 1fr; gap: 36px; }
   .calc__result { padding-top: 32px; border-top: 1px solid var(--line); }
