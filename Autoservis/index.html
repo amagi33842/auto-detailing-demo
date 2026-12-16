@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TORX — автосервис. Ремонт без сюрпризов</title>
+<meta name="claude:search" content="Лендинг автосервиса TORX на русском: услуги, прайс по категориям, калькулятор стоимости, отзывы, вопросы и онлайн-запись. Тёмный премиальный дизайн с оранжевыми акцентами, широкими заголовками и интерактивным тахометром. Сайт автомастерской, СТО, car service landing page.">
+<meta name="description" content="TORX — премиальный автосервис: диагностика, ТО, ремонт двигателя и КПП, тормозная система. Цену фиксируем до начала работ. Гарантия 5000 км.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700;800&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script>document.documentElement.classList.add("js")</script>
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="header" id="header">
+  <div class="container header__inner">
+    <a href="#top" class="logo">TOR<span>X</span></a>
+    <nav class="nav" id="nav">
+      <a href="#services">Услуги</a>
+      <a href="#prices">Цены</a>
+      <a href="#process">Как работаем</a>
+      <a href="#reviews">Отзывы</a>
+      <a href="#contacts">Контакты</a>
+      <a href="tel:+79000000000" class="nav__phone">+7 900 000-00-00</a>
+      <a href="#booking" class="btn btn--primary nav__cta">Записаться</a>
+    </nav>
+    <div class="header__right">
+      <a href="tel:+79000000000" class="header__phone">+7 900 000-00-00</a>
+      <a href="#booking" class="btn btn--primary btn--sm">Записаться</a>
+    </div>
+    <button class="burger" id="burger" aria-label="Открыть меню"><span></span><span></span></button>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="top">
+  <div class="hero__bg">
+    <img src="img/hero.jpg" alt="" class="hero__img">
+  </div>
+  <div class="hero__glow"></div>
+  <div class="container hero__content">
+    <div class="tag reveal"><i></i> Автосервис полного цикла · Москва</div>
+    <h1 class="hero__title reveal">Ремонт<br>без <em>сюрпризов</em></h1>
+    <p class="hero__text reveal">Диагностика, ТО и&nbsp;ремонт любой сложности. <br>Цену фиксируем до&nbsp;начала работ.</p>
+    <div class="hero__actions reveal">
+      <a href="#booking" class="btn btn--primary btn--lg">Записаться на сервис <span class="btn__arrow">→</span></a>
+      <a href="#prices" class="btn btn--ghost btn--lg">Рассчитать стоимость</a>
+    </div>
+  </div>
+  <div class="container">
+    <div class="stats">
+      <div class="stat reveal"><b>с 2013</b><span>года на рынке</span></div>
+      <div class="stat reveal"><b>8 постов</b><span>и 2 покрасочные камеры</span></div>
+      <div class="stat reveal"><b>9:00–21:00</b><span>ежедневно, без выходных</span></div>
+      <div class="stat reveal"><b>14 000+</b><span>машин отремонтировано</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- TACHOMETER -->
+<section class="tacho" id="tacho" aria-label="TORX в цифрах">
+  <div class="tacho__sticky">
+    <div class="tacho__grid-bg" aria-hidden="true"></div>
+    <div class="container tacho__inner">
+      <div class="tacho__copy">
+        <div class="tag"><i></i> TORX в цифрах</div>
+        <h2 class="h2">Сервис на&nbsp;<em>полных оборотах</em></h2>
+        <ol class="tacho__stages" id="tachoStages">
+          <li data-from="0"><span class="tacho__gear">1</span><div><b>15 мин</b><small>приёмка без очереди и&nbsp;ожидания</small></div></li>
+          <li data-from="2"><span class="tacho__gear">2</span><div><b>40 мин</b><small>компьютерная диагностика по&nbsp;60&nbsp;пунктам</small></div></li>
+          <li data-from="4"><span class="tacho__gear">3</span><div><b>1 день</b><small>на&nbsp;80% ремонтов — забираете машину вечером</small></div></li>
+          <li data-from="6"><span class="tacho__gear">4</span><div><b>5000 км</b><small>гарантия на&nbsp;работы и&nbsp;запчасти</small></div></li>
+        </ol>
+      </div>
+
+      <div class="tacho__gauge" id="tachoGauge">
+        <svg viewBox="0 0 400 400" aria-hidden="true">
+          <defs>
+            <linearGradient id="tachoGrad" x1="0" y1="1" x2="1" y2="0">
+              <stop offset="0" stop-color="#ff8a4c"/>
+              <stop offset="1" stop-color="#ff3d00"/>
+            </linearGradient>
+            <filter id="tachoGlow" x="-50%" y="-50%" width="200%" height="200%">
+              <feGaussianBlur stdDeviation="6" result="b"/>
+              <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+            </filter>
+          </defs>
+          <circle class="tacho__face" cx="200" cy="200" r="192"/>
+          <circle class="tacho__track" cx="200" cy="200" r="160"/>
+          <circle class="tacho__red" cx="200" cy="200" r="160"/>
+          <circle class="tacho__progress" id="tachoProgress" cx="200" cy="200" r="160" filter="url(#tachoGlow)"/>
+          <g id="tachoTicks"></g>
+          <g class="tacho__needle" id="tachoNeedle">
+            <path d="M196 214 L199 58 L201 58 L204 214 Z"/>
+          </g>
+          <circle class="tacho__hub" cx="200" cy="200" r="16"/>
+          <circle class="tacho__hub-dot" cx="200" cy="200" r="5"/>
+        </svg>
+        <div class="tacho__readout">
+          <div class="tacho__rpm"><span id="tachoRpm">0.0</span><small>×1000 об/мин</small></div>
+          <div class="tacho__value" id="tachoValue">15 мин</div>
+        </div>
+        <div class="tacho__max" id="tachoMax">MAX</div>
+      </div>
+    </div>
+    <div class="tacho__hint" id="tachoHint">Крутите вниз — разгоняемся <span>↓</span></div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="section" id="services">
+  <div class="container">
+    <div class="tag reveal"><i></i> Услуги</div>
+    <div class="section__head">
+      <h2 class="h2 reveal">Всё, что нужно <em>машине</em></h2>
+      <p class="section__lead reveal">От замены масла до капремонта двигателя — в&nbsp;одном месте и&nbsp;с&nbsp;одной гарантией.</p>
+    </div>
+
+    <div class="bento">
+      <a href="#booking" class="card card--big reveal">
+        <img src="img/engine.jpg" alt="Ремонт двигателя" loading="lazy">
+        <span class="card__arrow">↗</span>
+        <div class="card__body">
+          <span class="pill">от 20 000 ₽</span>
+          <h3>Ремонт ДВС и КПП</h3>
+          <p>Капремонт, замена ГРМ, ремонт АКПП, вариаторов и роботов. Работаем с&nbsp;оригиналом и&nbsp;проверенными аналогами.</p>
+        </div>
+      </a>
+      <a href="#booking" class="card card--grey reveal">
+        <span class="card__arrow">↗</span>
+        <div class="card__icon">
+          <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2"><rect x="6" y="10" width="36" height="24" rx="3"/><path d="M16 40h16M24 34v6M12 26l6-7 5 5 6-9 7 11"/></svg>
+        </div>
+        <div class="card__body">
+          <span class="pill">от 1 500 ₽</span>
+          <h3>Компьютерная диагностика</h3>
+          <p>60 пунктов за 40 минут</p>
+        </div>
+      </a>
+      <a href="#booking" class="card reveal">
+        <img src="img/electric.jpg" alt="Автоэлектрика и оптика" loading="lazy">
+        <span class="card__arrow">↗</span>
+        <div class="card__body">
+          <span class="pill">от 1 800 ₽</span>
+          <h3>Электрика и оптика</h3>
+          <p>Проводка, свет, ЭБУ и датчики</p>
+        </div>
+      </a>
+      <a href="#booking" class="card reveal">
+        <img src="img/oil.jpg" alt="Замена масла" loading="lazy">
+        <span class="card__arrow">↗</span>
+        <div class="card__body">
+          <span class="pill">от 1 500 ₽</span>
+          <h3>Замена фильтров и масел</h3>
+          <p>За 30 минут, пока вы пьёте кофе</p>
+        </div>
+      </a>
+      <a href="#booking" class="card card--accent reveal">
+        <span class="card__arrow card__arrow--dark">↗</span>
+        <div class="card__body">
+          <h3>Нет нужной услуги?</h3>
+          <p>Спроси мастера — ответим за 5 минут</p>
+        </div>
+      </a>
+    </div>
+
+    <div class="pricelist reveal" id="pricelist">
+      <div class="pricelist__tabs" role="tablist">
+        <button class="pricelist__tab is-active" data-cat="diag" role="tab">Диагностика<sup>хит</sup><span>4</span></button>
+        <button class="pricelist__tab" data-cat="to" role="tab">Техобслуживание<span>5</span></button>
+        <button class="pricelist__tab" data-cat="susp" role="tab">Ремонт подвески<span>5</span></button>
+        <button class="pricelist__tab" data-cat="engine" role="tab">Двигатель и КПП<span>5</span></button>
+        <button class="pricelist__tab" data-cat="extra" role="tab">Дополнительно<span>4</span></button>
+      </div>
+      <div class="pricelist__panel is-active" data-cat="diag" role="tabpanel">
+        <div class="pricelist__info"><h3>Диагностика</h3><p>Найдём причину до того, как она станет дорогим ремонтом.</p><a href="#booking" class="pricelist__link">Записаться →</a></div>
+        <ul class="services-list">
+          <li><span>Компьютерная диагностика <em class="hot">Популярное</em></span><b>от 1 500 ₽</b></li>
+          <li><span>Диагностика подвески <em class="hot">Популярное</em></span><b>от 1 200 ₽</b></li>
+          <li><span>Проверка авто перед покупкой</span><b>от 4 000 ₽</b></li>
+          <li><span>Комплексная диагностика автомобиля</span><b>от 3 500 ₽</b></li>
+        </ul>
+      </div>
+      <div class="pricelist__panel" data-cat="to" role="tabpanel">
+        <div class="pricelist__info"><h3>Техобслуживание</h3><p>Регламентное ТО по нормам производителя — гарантия дилера сохраняется.</p><a href="#booking" class="pricelist__link">Записаться →</a></div>
+        <ul class="services-list">
+          <li><span>Замена масла и фильтра</span><b>от 1 500 ₽</b></li>
+          <li><span>Замена воздушного фильтра</span><b>от 500 ₽</b></li>
+          <li><span>Замена тормозных колодок</span><b>от 2 000 ₽</b></li>
+          <li><span>Замена тормозной жидкости</span><b>от 1 500 ₽</b></li>
+          <li><span>Замена свечей зажигания</span><b>от 1 200 ₽</b></li>
+        </ul>
+      </div>
+      <div class="pricelist__panel" data-cat="susp" role="tabpanel">
+        <div class="pricelist__info"><h3>Ремонт подвески</h3><p>Вернём машине управляемость и тишину на неровностях.</p><a href="#booking" class="pricelist__link">Записаться →</a></div>
+        <ul class="services-list">
+          <li><span>Замена амортизаторов</span><b>от 3 000 ₽</b></li>
+          <li><span>Замена шаровой опоры</span><b>от 1 800 ₽</b></li>
+          <li><span>Замена ступичного подшипника</span><b>от 3 000 ₽</b></li>
+          <li><span>Ремонт рулевого управления</span><b>от 2 500 ₽</b></li>
+          <li><span>Замена сайлентблоков</span><b>от 2 000 ₽</b></li>
+        </ul>
+      </div>
+      <div class="pricelist__panel" data-cat="engine" role="tabpanel">
+        <div class="pricelist__info"><h3>Двигатель и КПП</h3><p>Сложные работы — с фотоотчётом и гарантией 5000 км.</p><a href="#booking" class="pricelist__link">Записаться →</a></div>
+        <ul class="services-list">
+          <li><span>Замена ремня ГРМ</span><b>от 6 000 ₽</b></li>
+          <li><span>Замена приводного ремня</span><b>от 1 500 ₽</b></li>
+          <li><span>Замена охлаждающей жидкости</span><b>от 1 500 ₽</b></li>
+          <li><span>Ремонт системы охлаждения</span><b>от 2 500 ₽</b></li>
+          <li><span>Замена сцепления</span><b>от 8 000 ₽</b></li>
+        </ul>
+      </div>
+      <div class="pricelist__panel" data-cat="extra" role="tabpanel">
+        <div class="pricelist__info"><h3>Дополнительно</h3><p>Всё, чтобы не ехать в три разных места.</p><a href="#booking" class="pricelist__link">Записаться →</a></div>
+        <ul class="services-list">
+          <li><span>Заправка кондиционера</span><b>от 2 500 ₽</b></li>
+          <li><span>Развал-схождение</span><b>от 2 500 ₽</b></li>
+          <li><span>Шиномонтаж</span><b>от 2 000 ₽</b></li>
+          <li><span>Замена аккумулятора</span><b>от 800 ₽</b></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY -->
+<section class="section section--dark" id="why">
+  <div class="container why">
+    <div class="why__left">
+      <div class="tag reveal"><i></i> Почему TORX</div>
+      <h2 class="h2 reveal">Честный сервис —<br>это <em>система</em></h2>
+      <p class="section__lead reveal">Мы построили сервис, в&nbsp;котором невозможно «накрутить» чек. Каждый шаг прозрачен: от&nbsp;приёмки до&nbsp;выдачи ключей.</p>
+      <div class="why__photo reveal">
+        <img src="img/master.jpg" alt="Мастер за работой" loading="lazy">
+        <div class="why__badge"><b>4.9</b><span>рейтинг на картах<br>1 200+ отзывов</span></div>
+      </div>
+    </div>
+    <div class="why__grid">
+      <div class="feature reveal">
+        <span class="feature__num">01</span>
+        <h3>Фиксированная цена</h3>
+        <p>Согласовываем смету до&nbsp;начала работ. Итоговый чек не&nbsp;вырастет ни&nbsp;на&nbsp;рубль без вашего «да».</p>
+      </div>
+      <div class="feature reveal">
+        <span class="feature__num">02</span>
+        <h3>Фото- и видеоотчёт</h3>
+        <p>Присылаем в&nbsp;мессенджер каждый этап ремонта. Видите, что меняем и&nbsp;почему.</p>
+      </div>
+      <div class="feature reveal">
+        <span class="feature__num">03</span>
+        <h3>Старые детали — вам</h3>
+        <p>Возвращаем всё, что сняли с&nbsp;машины. Никаких вопросов «а&nbsp;меняли ли&nbsp;вообще».</p>
+      </div>
+      <div class="feature reveal">
+        <span class="feature__num">04</span>
+        <h3>Гарантия 5000 км</h3>
+        <p>На&nbsp;работы и&nbsp;запчасти. Если что-то пойдёт не&nbsp;так — исправим бесплатно.</p>
+      </div>
+      <div class="feature reveal">
+        <span class="feature__num">05</span>
+        <h3>Мастера с опытом 10+ лет</h3>
+        <p>Сертификаты Bosch, ZF и&nbsp;регулярное обучение. Знаем ваш автомобиль изнутри.</p>
+      </div>
+      <div class="feature reveal">
+        <span class="feature__num">06</span>
+        <h3>Комфортная зона ожидания</h3>
+        <p>Кофе, Wi-Fi, панорамное окно в&nbsp;цех. Или подменный автомобиль на&nbsp;время ремонта.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section class="section" id="process">
+  <div class="container process">
+    <div class="process__left">
+      <div class="tag reveal"><i></i> Как работаем</div>
+      <h2 class="h2 reveal">Четыре шага<br>до <em>результата</em></h2>
+      <p class="section__lead reveal">Понятный процесс без&nbsp;скрытых пунктов. Вы&nbsp;всегда знаете, что происходит с&nbsp;машиной.</p>
+    </div>
+    <div class="timeline">
+      <div class="timeline__line"><span id="timelineFill"></span></div>
+      <div class="step reveal">
+        <div class="step__num">01</div>
+        <div>
+          <h3>Заявка и приёмка</h3>
+          <p>Записываетесь онлайн или по&nbsp;телефону. Мастер-приёмщик встречает и&nbsp;фиксирует состояние авто.</p>
+          <span class="step__accent">15 минут</span>
+        </div>
+      </div>
+      <div class="step reveal">
+        <div class="step__num">02</div>
+        <div>
+          <h3>Диагностика</h3>
+          <p>Находим причину, а&nbsp;не&nbsp;меняем всё подряд.</p>
+          <span class="step__accent">40 минут</span>
+        </div>
+      </div>
+      <div class="step reveal">
+        <div class="step__num">03</div>
+        <div>
+          <h3>Старт после согласования</h3>
+          <p>После согласования работ с&nbsp;клиентом приступаем к&nbsp;их&nbsp;выполнению.</p>
+          <span class="step__accent">Цена фиксируется</span>
+        </div>
+      </div>
+      <div class="step reveal">
+        <div class="step__num">04</div>
+        <div>
+          <h3>Выдача</h3>
+          <p>Отчёт о&nbsp;работах, старые детали и&nbsp;гарантия.</p>
+          <span class="step__accent">Гарантия 5000 км</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRICES -->
+<section class="section" id="prices">
+  <div class="container">
+    <div class="tag reveal"><i></i> Цены</div>
+    <div class="section__head">
+      <h2 class="h2 reveal">Сколько <em>стоит</em></h2>
+      <p class="section__lead reveal">Отметьте работы — покажем ориентир. Точную цену назовём после диагностики.</p>
+    </div>
+
+    <div class="calc reveal">
+      <div class="calc__tabs" role="tablist">
+        <button class="calc__tab is-active" data-k="1">Седан</button>
+        <button class="calc__tab" data-k="1.25">Кроссовер</button>
+        <button class="calc__tab" data-k="1.6">Премиум</button>
+      </div>
+      <div class="calc__body">
+        <div>
+          <div class="calc__label">Какие работы нужны</div>
+          <div class="calc__options">
+            <button class="opt is-active" data-p="3500">Плановое ТО</button>
+            <button class="opt is-active" data-p="1500">Компьютерная диагностика</button>
+            <button class="opt" data-p="1500">Замена масла и фильтра</button>
+            <button class="opt" data-p="2000">Тормозные колодки</button>
+            <button class="opt" data-p="1500">Тормозная жидкость</button>
+            <button class="opt" data-p="1200">Свечи зажигания</button>
+            <button class="opt" data-p="3000">Амортизаторы</button>
+            <button class="opt" data-p="2000">Сайлентблоки</button>
+            <button class="opt" data-p="6000">Ремень ГРМ</button>
+            <button class="opt" data-p="1500">Охлаждающая жидкость</button>
+            <button class="opt" data-p="2500">Развал-схождение</button>
+            <button class="opt" data-p="2500">Кондиционер</button>
+            <button class="opt" data-p="2000">Шиномонтаж</button>
+            <button class="opt" data-p="800">Замена аккумулятора</button>
+          </div>
+        </div>
+        <div class="calc__result">
+          <div class="calc__label">Ориентир</div>
+          <div class="calc__price">от <span id="calcPrice">5 000</span> ₽</div>
+          <p class="calc__note">Стоимость работ без учёта запчастей. Детали подберём под ваш бюджет.</p>
+          <a href="#booking" class="btn btn--primary btn--block" id="calcBtn">Записаться</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROMO -->
+<section class="promo">
+  <div class="container">
+    <div class="promo__box reveal">
+      <div class="promo__text">
+        <span class="pill pill--dark">До 31 декабря</span>
+        <h2>Зимний чек‑ап<br><em>бесплатно</em></h2>
+        <p>Проверим аккумулятор, антифриз, свечи, тормоза и&nbsp;шины при любом ТО. Подготовим машину к&nbsp;морозам, чтобы утро начиналось с&nbsp;первого поворота ключа.</p>
+        <a href="#booking" class="btn btn--dark btn--lg">Забрать предложение <span class="btn__arrow btn__arrow--light">→</span></a>
+      </div>
+      <div class="promo__big">−0 ₽</div>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section class="section" id="reviews">
+  <div class="container">
+    <div class="tag reveal"><i></i> Отзывы</div>
+    <div class="section__head">
+      <h2 class="h2 reveal">Говорят <em>клиенты</em></h2>
+      <div class="slider-nav reveal">
+        <button id="revPrev" aria-label="Назад">←</button>
+        <button id="revNext" aria-label="Вперёд">→</button>
+      </div>
+    </div>
+    <div class="reviews" id="reviewsTrack">
+      <article class="review">
+        <div class="review__stars">★★★★★</div>
+        <p>«В другом сервисе насчитали 90 тысяч на&nbsp;ремонт коробки. Здесь нашли проблему в&nbsp;датчике — заплатил 7&nbsp;800. Прислали видео, отдали старую деталь. Теперь только сюда.»</p>
+        <div class="review__author"><span class="avatar">АК</span><div><b>Алексей К.</b><small>Kia Sportage, 2019</small></div></div>
+      </article>
+      <article class="review">
+        <div class="review__stars">★★★★★</div>
+        <p>«Цену назвали до&nbsp;начала работ — и&nbsp;в&nbsp;итоге она не&nbsp;изменилась. Для меня как для девушки, которая не&nbsp;разбирается в&nbsp;машинах, это главное.»</p>
+        <div class="review__author"><span class="avatar">МС</span><div><b>Марина С.</b><small>Volkswagen Tiguan, 2021</small></div></div>
+      </article>
+      <article class="review">
+        <div class="review__stars">★★★★★</div>
+        <p>«Делал капремонт мотора. Каждый день получал фотоотчёт, мастер на&nbsp;связи. Сдали в&nbsp;срок, прошло уже 20 000 км — полёт нормальный.»</p>
+        <div class="review__author"><span class="avatar">ДВ</span><div><b>Дмитрий В.</b><small>BMW 5 серии, 2017</small></div></div>
+      </article>
+      <article class="review">
+        <div class="review__stars">★★★★★</div>
+        <p>«Обслуживаю здесь корпоративный парк из&nbsp;12 машин. Удобный документооборот, всегда есть свободный пост, и&nbsp;ни&nbsp;разу не&nbsp;подвели по&nbsp;срокам.»</p>
+        <div class="review__author"><span class="avatar">ИП</span><div><b>Игорь П.</b><small>Автопарк компании</small></div></div>
+      </article>
+      <article class="review">
+        <div class="review__stars">★★★★★</div>
+        <p>«Приехал на&nbsp;замену масла, пока ждал — выпил кофе и&nbsp;посмотрел через стекло, как работают. Чисто, быстро, без навязывания лишнего.»</p>
+        <div class="review__author"><span class="avatar">РН</span><div><b>Роман Н.</b><small>Toyota Camry, 2020</small></div></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="section section--dark" id="faq">
+  <div class="container faq">
+    <div>
+      <div class="tag reveal"><i></i> Вопросы</div>
+      <h2 class="h2 reveal">Частые <em>вопросы</em></h2>
+      <p class="section__lead reveal">Не нашли ответ? Позвоните — мастер на&nbsp;связи с&nbsp;9 до&nbsp;21.</p>
+    </div>
+    <div class="faq__list">
+      <details class="faq__item reveal" open>
+        <summary>Сохранится ли заводская гарантия?<span></span></summary>
+        <p>Да. Мы&nbsp;работаем по&nbsp;регламенту производителя, используем допустимые материалы и&nbsp;делаем отметку в&nbsp;сервисной книжке. Дилерская гарантия сохраняется по&nbsp;закону.</p>
+      </details>
+      <details class="faq__item reveal">
+        <summary>Можно со своими запчастями?<span></span></summary>
+        <p>Можно. Проверим детали перед установкой, а&nbsp;на&nbsp;работу дадим гарантию. Если хотите — подберём запчасти сами: оригинал или проверенные аналоги.</p>
+      </details>
+      <details class="faq__item reveal">
+        <summary>Сколько ждать запись?<span></span></summary>
+        <p>Обычно — в&nbsp;день обращения или на&nbsp;следующий. На&nbsp;8&nbsp;постах всегда найдётся окно, а&nbsp;диагностику и&nbsp;замену масла делаем без записи.</p>
+      </details>
+      <details class="faq__item reveal">
+        <summary>Что если цена всё-таки изменится?<span></span></summary>
+        <p>Если в&nbsp;процессе обнаружится скрытая неисправность, мы&nbsp;остановим работы, пришлём фото и&nbsp;новую смету. Без вашего согласия ничего не&nbsp;меняем и&nbsp;не&nbsp;добавляем в&nbsp;чек.</p>
+      </details>
+      <details class="faq__item reveal">
+        <summary>Работаете с юрлицами?<span></span></summary>
+        <p>Да, обслуживаем корпоративные автопарки по&nbsp;договору: безналичный расчёт, закрывающие документы, отдельный менеджер и&nbsp;приоритетная запись.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- BOOKING / CONTACTS -->
+<section class="section" id="booking">
+  <div class="container booking" id="contacts">
+    <div class="booking__info">
+      <div class="tag reveal"><i></i> Контакты</div>
+      <h2 class="h2 reveal">Запишитесь<br>на <em>сервис</em></h2>
+      <p class="section__lead reveal">Оставьте заявку — перезвоним за&nbsp;5 минут, подберём удобное время и&nbsp;сориентируем по&nbsp;цене.</p>
+      <ul class="contacts reveal">
+        <li><small>Телефон</small><a href="tel:+79000000000">+7 900 000-00-00</a></li>
+        <li><small>Адрес</small><span>Москва, ул. Моторная, 17, стр. 2</span></li>
+        <li><small>Режим работы</small><span>Ежедневно 9:00–21:00</span></li>
+        <li><small>Почта</small><a href="mailto:service@torx.example">service@torx.example</a></li>
+      </ul>
+    </div>
+    <form class="form reveal" id="bookingForm" novalidate>
+      <div class="form__title">Онлайн-запись</div>
+      <label class="field"><span>Ваше имя</span><input type="text" name="name" placeholder="Иван" required></label>
+      <label class="field"><span>Телефон</span><input type="tel" name="phone" placeholder="+7 (___) ___-__-__" required></label>
+      <label class="field"><span>Марка и модель</span><input type="text" name="car" placeholder="Например, Toyota Camry"></label>
+      <label class="field"><span>Что беспокоит</span><textarea name="msg" rows="3" placeholder="Опишите проблему или нужную услугу"></textarea></label>
+      <button type="submit" class="btn btn--primary btn--block btn--lg">Отправить заявку <span class="btn__arrow">→</span></button>
+      <p class="form__note">Нажимая кнопку, вы соглашаетесь с политикой обработки персональных данных.</p>
+      <div class="form__success" id="formSuccess">
+        <div class="form__check">✓</div>
+        <h3>Заявка принята!</h3>
+        <p>Перезвоним в течение 5 минут.</p>
+      </div>
+    </form>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer__big">TOR<span>X</span></div>
+    <div class="footer__row">
+      <span>© 2013–2026 TORX. Автосервис полного цикла</span>
+      <nav>
+        <a href="#services">Услуги</a>
+        <a href="#prices">Цены</a>
+        <a href="#reviews">Отзывы</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+      <a href="#top" class="footer__up">Наверх ↑</a>
+    </div>
+  </div>
+</footer>
+
+<a href="#booking" class="fab" aria-label="Записаться">Записаться</a>
+
+<script src="script.js"></script>
+</body>
+</html>
